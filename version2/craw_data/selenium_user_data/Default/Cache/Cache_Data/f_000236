@@ -1,0 +1,822 @@
+
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>
+	Bản án: số 35 ngày 24/01/2025 của  Tòa án nhân dân khu vực 3 - Cà Mau,  tỉnh Cà Mau Lê Thị Yến N-Mai Chí N1 - Vụ án ly hôn về mâu thuẫn gia đình
+</title><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta id="ctl00_toaan" http-equiv="congbobanan.toaan.gov.vn" content="cong bo ban an congbobanan.toaan.gov.vn" /><link rel="apple-touch-icon-precomposed" sizes="57x57" href="/Resources/Images/Logo/57_57_icon_home.png" /><link rel="shortcut icon" type="image/ico" href="/Resources/Images/favicon.ico" /><link href="/Resources/Ecomboard/css/c3.css" rel="stylesheet" /><link href="/Resources/Ecomboard/css/style.css" rel="stylesheet" />
+    
+    <script src="/Resources/Css/bootstrap/jquery.min.js"></script>
+    <script src="/Resources/Css/bootstrap/bootstrap.min.js"></script>
+    <link href="/Resources/Css/bootstrap/bootstrap.min.css" rel="stylesheet" /><link href="/Resources/Css/bootstrap/common.css" rel="stylesheet" /><link href="/Resources/Css/bootstrap/sb-admin-2.css" rel="stylesheet" /><link href="/Resources/Css/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" /><link href="/Resources/Css/Website_FrontEnd.css" type="text/css" rel="Stylesheet" />
+
+    <script src="/Resources/Css/bootstrap/html5shiv.js"></script>
+    <script src="/Resources/Css/bootstrap/respond.min.js"></script>
+    <script src="/Resources/Js/Manager_min.js" type="text/javascript"></script>
+
+    <link href="/Resources/mega-site-navigation/css/reset.css" rel="stylesheet" /><link href="/Resources/mega-site-navigation/css/style.css" rel="stylesheet" /><link href="/Resources/Css/chosen.css" rel="stylesheet" />
+    <script src="/Resources/mega-site-navigation/js/modernizr.js"></script>
+    <script charset="UTF-8" src="//cdn.sendpulse.com/28edd3380a1c17cf65b137fe96516659/js/push/50eb3e7bbdbc0dbbcf762b156d3884d9_1.js" async></script>
+
+    
+</head>
+<body>
+    <section class="navbar-fixed-top">
+        <header class="cd-main-header">
+            <ul class="cd-header-buttons">
+                <li><a class="cd-nav-trigger" href="#cd-primary-nav"><span></span></a></li>
+            </ul>
+            <!-- cd-header-buttons -->
+
+            <nav class="cd-nav">
+                <ul id="cd-primary-nav" class="cd-primary-nav is-fixed">
+                    <li class=''><a href='/'><strong>Trang chủ</strong></a></li><li class=''><a href='/1tatcvn/gioi-thieu'><strong>Giới thiệu</strong></a></li><li class=''><a href='/0tat1cvn/ban-an-quyet-dinh'><strong>Bản án - quyết định</strong></a></li><li class=''><a href='/6tatcvn/Thong-ke'><strong>Thống kê</strong></a></li>
+                </ul>
+                <!-- primary-nav -->
+            </nav>
+        </header>
+    </section>
+    <div style="clear: both"></div>
+    <form name="aspnetForm" method="post" action="./chi-tiet-ban-an" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUINTY1NjQ1NjMPFgIeE1ZhbGlkYXRlUmVxdWVzdE1vZGUCARYCZg9kFgYCAw8WAh4EVGV4dAXHAjxsaSBjbGFzcz0nJz48YSBocmVmPScvJz48c3Ryb25nPlRyYW5nIGNo4bunPC9zdHJvbmc+PC9hPjwvbGk+PGxpIGNsYXNzPScnPjxhIGhyZWY9Jy8xdGF0Y3ZuL2dpb2ktdGhpZXUnPjxzdHJvbmc+R2nhu5tpIHRoaeG7h3U8L3N0cm9uZz48L2E+PC9saT48bGkgY2xhc3M9Jyc+PGEgaHJlZj0nLzB0YXQxY3ZuL2Jhbi1hbi1xdXlldC1kaW5oJz48c3Ryb25nPkLhuqNuIMOhbiAtIHF1eeG6v3QgxJHhu4tuaDwvc3Ryb25nPjwvYT48L2xpPjxsaSBjbGFzcz0nJz48YSBocmVmPScvNnRhdGN2bi9UaG9uZy1rZSc+PHN0cm9uZz5UaOG7kW5nIGvDqjwvc3Ryb25nPjwvYT48L2xpPmQCBQ9kFgQCAw9kFgICAg9kFgJmD2QWAgIBDxAPFgIeC18hRGF0YUJvdW5kZ2QQFQ8MVGjhuqltIHBow6FuEcSQaeG7gXUgdHJhIHZpw6puEFRo4bqpbSB0cmEgdmnDqm4XQ8OhbiBi4buZLCBjw7RuZyBjaOG7qWMRVGjGsCBrw70gVMOyYSDDoW4wR2nhuqNuZyB2acOqbiDEkeG6oWkgaOG7jWMgY2h1ecOqbiBuZ8OgbmggbHXhuq10ElRy4buNbmcgdMOgaSB2acOqbilOaMOgIG5naGnDqm4gY+G7qXUsIGNodXnDqm4gZ2lhIHBow6FwIGzDvRFIw7JhIGdp4bqjaSB2acOqbiBTaW5oIHZpw6puIGNodXnDqm4gbmfDoG5oIGx14bqtdApMdeG6rXQgZ2lhDU5nxrDhu51pIGTDom4KTHXhuq10IHPGsAlLaMOhYyAuLi4RS2nhu4NtIHPDoXQgdmnDqm4VDwExAjE1ATUBMgEzATQBOQE4AjExATYCMTICMTABNwIxMwIxNBQrAw9nZ2dnZ2dnZ2dnZ2dnZ2dkZAIFD2QWAgIBD2QWAmYPZBYGZg8WAh8BBcUWCiAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJwYW5lbCBwYW5lbC1ibHVlIj4KICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9InBhbmVsLWhlYWRpbmciPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3Ryb25nPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxhYmVsPkLhuqNuIMOhbiBz4buROiA8L2xhYmVsPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4+MzU8YnIvPiBuZ8OgeSAyNC8wMS8yMDI1PC9zcGFuPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L3N0cm9uZz4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHVsIGNsYXNzPSJsaXN0X2NvdW50X3B1YiI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsaT48aSBjbGFzcz0iZmEgZmEtZXllIj48L2k+IDEgPC9saT48bGk+PGkgY2xhc3M9ImZhIGZhLWRvd25sb2FkIj48L2k+IDEgPC9saT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC91bD4KCiAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgICAgICAgPHVsIGNsYXNzPSJsaXN0LWdyb3VwIiBzdHlsZT0icGFkZGluZy1ib3R0b206IDEwcHg7Ij4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpIGNsYXNzPSJsaXN0LWdyb3VwLWl0ZW0iPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxhYmVsPlTDqm4gYuG6o24gw6FuOiA8L2xhYmVsPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4+TMOqIFRo4buLIFnhur9uIE4tTWFpIENow60gTjEgPHRpbWU+KDA0LjA4LjIwMjUpPC9zcGFuPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2xpPjxsaSBjbGFzcz0ibGlzdC1ncm91cC1pdGVtIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsYWJlbD5RdWFuIGjhu4cgcGjDoXAgbHXhuq10OjwvbGFiZWw+PHNwYW4gc3R5bGU9ImxpbmUtaGVpZ2h0OjIxcHgiPlbhu6Ugw6FuIGx5IGjDtG4gduG7gSBtw6J1IHRodeG6q24gZ2lhIMSRw6xuaDwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9saT48bGkgY2xhc3M9Imxpc3QtZ3JvdXAtaXRlbSI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGFiZWw+Q+G6pXAgeMOpdCB44butOiA8L2xhYmVsPjxzcGFuPlPGoSB0aOG6qW08L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsaSBjbGFzcz0ibGlzdC1ncm91cC1pdGVtIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsYWJlbD5Mb+G6oWkgduG7pS92aeG7h2M6PC9sYWJlbD48c3Bhbj5Iw7RuIG5ow6JuIHbDoCBnaWEgxJHDrG5oPC9zcGFuPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGkgY2xhc3M9Imxpc3QtZ3JvdXAtaXRlbSI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGFiZWw+VMOyYSDDoW4geMOpdCB44butOjwvbGFiZWw+PHNwYW4+IFTDsmEgw6FuIG5ow6JuIGTDom4ga2h1IHbhu7FjIDMgLSBDw6AgTWF1LCAgdOG7iW5oIEPDoCBNYXU8L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsaSBjbGFzcz0ibGlzdC1ncm91cC1pdGVtIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsYWJlbD7DgXAgZOG7pW5nIMOhbiBs4buHOjwvbGFiZWw+PHNwYW4+IEtow7RuZzwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9saT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpIGNsYXNzPSJsaXN0LWdyb3VwLWl0ZW0iPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsYWJlbD7EkMOtbmggY2jDrW5oOjwvbGFiZWw+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4+MDwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9saT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpIGNsYXNzPSJsaXN0LWdyb3VwLWl0ZW0iPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3M9IkRlc2NyaXB0aW9uX3B1YiI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxhYmVsPlRow7RuZyB0aW4gduG7gSB24bulL3Zp4buHYzogPC9sYWJlbD4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3Bhbj5DaOG6pXAgbmjhuq1uIHnDqnUgY+G6p3Uga2jhu59pIGtp4buHbiBj4bunYSBuZ3V5w6puIMSRxqFuLjwvc3Bhbj4gCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGkgY2xhc3M9Imxpc3QtZ3JvdXAtaXRlbSI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4+PHN0cm9uZz5U4buVbmcgc+G7kSBsxrDhu6N0IMSRxrDhu6NjIGLDrG5oIGNo4buNbiBsw6BtIG5ndeG7k24gcGjDoXQgdHJp4buDbiDDoW4gbOG7hzogMDwvc3Ryb25nPjwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9saT4KICAgICAgICAgICAgICAgICAgICAgICA8L3VsPgogICAgICAgICAgICAgICAgICA8L2Rpdj5kAgEPZBYCZg9kFgoCAw8WAh8BBW88bGFiZWwgc3R5bGU9ImxpbmUtaGVpZ2h0OjIwcHgiPsOdIGtp4bq/biBwaOG6o24gaOG7k2kgxJHhu5FpIHbhu5tpIELhuqNuIMOhbiBz4buROiAzNSBuZ8OgeSAyNC8wMS8yMDI1PC9sYWJlbD5kAg0PEGRkFgBkAhEPFgIeBXN0eWxlBQ1kaXNwbGF5Om5vbmU7ZAIVDw8WAh4ISW1hZ2VVcmwFPS9SZXNvdXJjZXMvU2VjdXJpdGllcy9HZW5lcmF0ZUNhcHRjaGEuYXNweD82Mzg4OTk1MDMyODQ3Nzc2MzNkZAIZDw8WAh8BZWRkAgIPFgIfAQWeRQogICAgICAgICAgICAgICAgIDx1bCBjbGFzcz0ibmF2IG5hdi1waWxscyBuYXYtanVzdGlmaWVkIj4KICAgICAgICAgICAgICAgICAgIDxsaSBjbGFzcz0ibmF2LWl0ZW0gYWN0aXZlIj48YSBocmVmPSIjMWIiIGRhdGEtdG9nZ2xlPSJ0YWIiIHN0eWxlPSJib3JkZXItbGVmdDogMXB4IHNvbGlkICNiOGMzY2U7Ij5C4bqjbiDDoW48L2E+PC9saT4KICAgICAgICAgICAgICAgICAgIDxsaSBjbGFzcz0ibmF2LWl0ZW0iPjxhIGNsYXNzPSJuYXYtbGluayIgaHJlZj0iIzJiIiBkYXRhLXRvZ2dsZT0idGFiIj5U4bqjaSBi4bqjbiDDoW48L2E+PC9saT4KICAgICAgICAgICAgICAgICAgIDxsaSBjbGFzcz0ibmF2LWl0ZW0iPjxhIGNsYXNzPSJuYXYtbGluayIgaHJlZj0iIzNiIiBkYXRhLXRvZ2dsZT0idGFiIj5U4bqjaSBi4bqjbiDEkcOtbmggY2jDrW5oPC9hPjwvbGk+CiAgICAgICAgICAgICAgICAgICA8bGkgY2xhc3M9Im5hdi1pdGVtIj48YSBjbGFzcz0ibmF2LWxpbmsiIGhyZWY9IiM0YiIgZGF0YS10b2dnbGU9InRhYiI+QuG6o24gw6FuLCBxdXnhur90IMSR4buLbmggdMawxqFuZyB04buxIHbhu4EgY8O5bmcgcXVhbiBo4buHIHBow6FwIGx14bqtdDwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgPGxpIGNsYXNzPSJuYXYtaXRlbSI+PGEgY2xhc3M9Im5hdi1saW5rIiBocmVmPSIjNWIiIGRhdGEtdG9nZ2xlPSJ0YWIiPsOBbiBs4buHIMOhcCBk4bulbmc8L2E+PC9saT4KICAgICAgICAgICAgICAgICA8L3VsPgogICAgICAgICAgICAgICAgPGRpdiBjbGFzcz0idGFiLWNvbnRlbnQgY2xlYXJmaXgiPgogICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9InRhYi1wYW5lIGFjdGl2ZSIgaWQ9IjFiIiBzdHlsZT0iIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9InRpdGxlX2RldGFpX3RhYl9wdWIiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzPSJ0aXRsZV9pdGVtX3RhYl9wdWIiPk5nw6B5IHR1ecOqbiDDoW46IDI0LzAxLzIwMjU8L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBzdHlsZT0ibWFyZ2luLXRvcDogNXB4OyI+PGlmcmFtZSBpZD0iaWZyYW1lX3B1YiIgc3JjPSIvUmVzb3VyY2VzL3BkZmpzL3dlYi92aWV3ZXIuaHRtbD9maWxlPSUyRjN0YTE4NjM1MTd0MWN2bi8iIHJ1bmF0PSJzZXJ2ZXIiPjwvaWZyYW1lPgogICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PjxkaXYgY2xhc3M9InRhYi1wYW5lIiBpZD0iMmIiPgogICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzcz0idGl0bGVfZGV0YWlfdGFiX3B1YiI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzcz0idGl0bGVfaXRlbV90YWJfcHViIj5U4bqjaSBi4bqjbiDDoW48L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PjxkaXYgY2xhc3M9ImJ0bl9zZXRfY29sb3IiPjxpIGNsYXNzPSJmYSBmYS1kb3dubG9hZCIgYXJpYS1oaWRkZW49InRydWUiPjwvaT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxhIGhyZWY9Ii81dGExODYzNTE3dDFjdm4vTmhpTmd1eWVuLnBkZiIgZG93bmxvYWQ+MzUucGRmPC9hPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgICAgPC9kaXY+PGRpdiBjbGFzcz0idGFiLXBhbmUiIGlkPSIzYiI+CiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9InRpdGxlX2RldGFpX3RhYl9wdWIiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3M9InRpdGxlX2l0ZW1fdGFiX3B1YiI+VOG6o2kgYuG6o24gxJHDrW5oIGNow61uaDwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+PC9kaXY+CiAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzcz0idGFiLXBhbmUiIGlkPSI0YiI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9InRpdGxlX2RldGFpX3RhYl9wdWIiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzcz0idGl0bGVfaXRlbV90YWJfcHViIj5C4bqjbiDDoW4sIHF1eeG6v3QgxJHhu4tuaCB0xrDGoW5nIHThu7EgduG7gSBjw7luZyBxdWFuIGjhu4cgcGjDoXAgbHXhuq10PC9zcGFuPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBzdHlsZT0ibWFyZ2luLXRvcDogNXB4OyI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9InRleHRfaW5uZXJfc2ltaWxhciI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8dWw+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsaT48YSBocmVmPSIvMnRhMTE3MXQxY3ZuL2NoaS10aWV0LWJhbi1hbiI+QuG6o24gw6FuOiBz4buRIDAyLzIwMTYvSE5HxJAtU1QgbmfDoHkgMTIvMDQvMjAxNiBj4bunYSAgVEFORCBUWC4gQXl1biBQYSwgIHThu4luaCBHaWEgTGFpIGx5IGjDtG4sIHRyYW5oIGNo4bqlcCBjaGlhIHTDoGkgc+G6o24ga2hpIGx5IGjDtG4gLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDE4LjA3LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTMzOTB0MWN2bi9jaGktdGlldC1iYW4tYW4iPkLhuqNuIMOhbjogc+G7kSAyNjIgbmfDoHkgMjkvMDYvMjAxNyBj4bunYSAgVEFORCBodXnhu4duIENow6J1IFBow7osICB04buJbmggQW4gR2lhbmcgVHJhbmggY2jhuqVwIGjDtG4gbmjDom4gdsOgIGdpYSDEkcOsbmggLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDExLjA4LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTg1N3QxY3ZuL2NoaS10aWV0LWJhbi1hbiI+UXV54bq/dCDEkeG7i25oOiBz4buRIDE2OCBuZ8OgeSAxNS8wNi8yMDE3IGPhu6dhICBUQU5EIFRQLiBHw7IgQ8O0bmcsICB04buJbmggVGnhu4FuIEdpYW5nIE5ndXnhu4VuIFRo4buLIE5n4buNYyBMIC0gVHLhuqduIFbEg24gTCAtIFbhu6Ugw6FuIGx5IGjDtG4gduG7gSBtw6J1IHRodeG6q24gZ2lhIMSRw6xuaCA8dGltZT4oMTcuMDcuMjAxNyk8L3RpbWU+PC9hPjwvbGk+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsaT48YSBocmVmPSIvMnRhMzUxMXQxY3ZuL2NoaS10aWV0LWJhbi1hbiI+UXV54bq/dCDEkeG7i25oOiBz4buRIDQ2MiBuZ8OgeSAyMC8wNy8yMDE3IGPhu6dhICBUQU5EIFF14bqtbiA3LCAgVFAuIEjhu5MgQ2jDrSBNaW5oIELDoCBYIC0gw5RuZyBUIC0gVuG7pSDDoW4gbHkgaMO0biB24buBIG3DonUgdGh14bqrbiBnaWEgxJHDrG5oIDx0aW1lPigxMS4wOC4yMDE3KTwvdGltZT48L2E+PC9saT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIGhyZWY9Ii8ydGEzMzAxdDFjdm4vY2hpLXRpZXQtYmFuLWFuIj5RdXnhur90IMSR4buLbmg6IHPhu5EgNDAgbmfDoHkgMjUvMDcvMjAxNyBj4bunYSAgVEFORCBodXnhu4duIEhvw6BuaCBC4buTLCAgdOG7iW5oIFF14bqjbmcgTmluaCBRdXnhur90IMSR4buLbmggY8O0bmcgbmjhuq1uIHRodeG6rW4gdMOsbmggbHkgaMO0biB2w6Agc+G7sSB0aG/huqMgdGh14bqtbiBj4bunYSBjw6FjIMSRxrDGoW5nIHPhu7EgLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDExLjA4LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTIzMDN0MWN2bi9jaGktdGlldC1iYW4tYW4iPlF1eeG6v3QgxJHhu4tuaDogc+G7kSAyMy8yMDE3LyBRxJBTVCAtIEhOR8SQIG5nw6B5IDE0LzA3LzIwMTcgY+G7p2EgIFRBTkQgaHV54buHbiBWxINuIENo4bqlbiwgIHThu4luaCBZw6puIELDoWkgSMO0biBuaMOibiBnaWEgxJHDrG5oIC0gVuG7pSDDoW4gbHkgaMO0biB24buBIG3DonUgdGh14bqrbiBnaWEgxJHDrG5oIDx0aW1lPigwNC4wOC4yMDE3KTwvdGltZT48L2E+PC9saT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIGhyZWY9Ii8ydGExOTgwdDFjdm4vY2hpLXRpZXQtYmFuLWFuIj5RdXnhur90IMSR4buLbmg6IHPhu5EgMzQgbmfDoHkgMDcvMDcvMjAxNyBj4bunYSAgVEFORCBodXnhu4duIELhuq9jIEjDoCwgIHThu4luaCBMw6BvIENhaSBMeSBow7RuLCB0cmFuaCBjaOG6pXAgduG7gSBudcO0aSBjb24ga2hpIGx5IGjDtG4gLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDAyLjA4LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTMyMzV0MWN2bi9jaGktdGlldC1iYW4tYW4iPlF1eeG6v3QgxJHhu4tuaDogc+G7kSAxMTUgbmfDoHkgMTEvMDcvMjAxNyBj4bunYSAgVEFORCBodXnhu4duIMSQ4buTbmcgUGjDuiwgIHThu4luaCBCw6xuaCBQaMaw4bubYyAgR2nhuqNpIHF1eeG6v3QgbHkgaMO0biAtIFbhu6Ugw6FuIGx5IGjDtG4gduG7gSBtw6J1IHRodeG6q24gZ2lhIMSRw6xuaCA8dGltZT4oMTEuMDguMjAxNyk8L3RpbWU+PC9hPjwvbGk+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxsaT48YSBocmVmPSIvMnRhMjAyMHQxY3ZuL2NoaS10aWV0LWJhbi1hbiI+UXV54bq/dCDEkeG7i25oOiBz4buRIDExMC8yMDE3L1HEkFNULUhOR8SQIG5nw6B5IDAzLzA3LzIwMTcgY+G7p2EgIFRBTkQgVFguIFBow7ogTeG7uSwgIHThu4luaCBCw6AgUuG7i2FfVsWpbmcgVMOgdSBRdXnhur90IMSR4buLbmggY8O0bmcgbmjhuq1uIHRodeG6rW4gdMOsbmggbHkgaMO0biB2w6Agc+G7sSB0aOG7j2EgdGh14bqtbiBj4bunYSBjw6FjIMSRxrDGoW5nIHPhu7EgLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDAzLjA4LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTMzMjZ0MWN2bi9jaGktdGlldC1iYW4tYW4iPlF1eeG6v3QgxJHhu4tuaDogc+G7kSAxMDIvMjAxNy9RxJBTVC1ITkfEkCBuZ8OgeSAwNC8wOC8yMDE3IGPhu6dhICBUQU5EIGh1eeG7h24gTmFtIFPDoWNoLCAgdOG7iW5oIEjhuqNpIETGsMahbmcgTmd1eeG7hW4gVGjhu4sgRCAtIFThuqEgVsSDbiAoUXVhbmcpIEMgLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDExLjA4LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTEzNjV0MWN2bi9jaGktdGlldC1iYW4tYW4iPlF1eeG6v3QgxJHhu4tuaDogc+G7kSAyNCBuZ8OgeSAxMy8wNy8yMDE3IGPhu6dhICBUQU5EIGh1eeG7h24gxJDhuqEgSHVvYWksICB04buJbmggTMOibSDEkOG7k25nIGx5IGjDtG4gLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDIwLjA3LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTMwODV0MWN2bi9jaGktdGlldC1iYW4tYW4iPlF1eeG6v3QgxJHhu4tuaDogc+G7kSA3MS8yMDE3IG5nw6B5IDE0LzA3LzIwMTcgY+G7p2EgIFRBTkQgaHV54buHbiBMxrDGoW5nIFPGoW4sICB04buJbmggSMOyYSBCw6xuaCBMeSBow7RuIC0gVuG7pSDDoW4gbHkgaMO0biB24buBIG3DonUgdGh14bqrbiBnaWEgxJHDrG5oIDx0aW1lPigxMC4wOC4yMDE3KTwvdGltZT48L2E+PC9saT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIGhyZWY9Ii8ydGEzMDU1dDFjdm4vY2hpLXRpZXQtYmFuLWFuIj5RdXnhur90IMSR4buLbmg6IHPhu5EgNDkgbmfDoHkgMTgvMDcvMjAxNyBj4bunYSAgVEFORCBUWC4gQmEgxJDhu5NuLCAgdOG7iW5oIFF14bqjbmcgQsOsbmggUXV54bq/dCDEkeG7i25oIGPDtG5nIG5o4bqtbiB0aHXhuq1uIHTDrG5oIGx5IGjDtG4gdsOgIHPhu7EgdGjhu49hIHRodeG6rW4gY+G7p2EgY8OhYyDEkcawxqFuZyBz4buxIC0gVuG7pSDDoW4gbHkgaMO0biB24buBIG3DonUgdGh14bqrbiBnaWEgxJHDrG5oIDx0aW1lPigxMC4wOC4yMDE3KTwvdGltZT48L2E+PC9saT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIGhyZWY9Ii8ydGEzMDQ2dDFjdm4vY2hpLXRpZXQtYmFuLWFuIj5RdXnhur90IMSR4buLbmg6IHPhu5EgNzgvMjAxNy9ITkfEkCBuZ8OgeSAxMy8wNy8yMDE3IGPhu6dhICBUQU5EIFRQLiBQaOG7pyBMw70sICB04buJbmggSMOgIE5hbSBOZ3V5ZW4gS2ltIEEgUGhhbSBUdWFuIEEgLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDEwLjA4LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTQyMTh0MWN2bi9jaGktdGlldC1iYW4tYW4iPlF1eeG6v3QgxJHhu4tuaDogc+G7kSAyMjkgbmfDoHkgMjQvMDcvMjAxNyBj4bunYSAgVEFORCBodXnhu4duIENow6J1IFRow6BuaCwgIHThu4luaCBUw6J5IE5pbmggWGluIGx5IGjDtG4gLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDE2LjA4LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTE5MDR0MWN2bi9jaGktdGlldC1iYW4tYW4iPlF1eeG6v3QgxJHhu4tuaDogc+G7kSA1MSBuZ8OgeSAxMi8wNy8yMDE3IGPhu6dhICBUQU5EIGh1eeG7h24gSOG7m24gUXXhuqNuLCAgdOG7iW5oIELDrG5oIFBoxrDhu5tjIEx5IGjDtG4gLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDAyLjA4LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTMzNTB0MWN2bi9jaGktdGlldC1iYW4tYW4iPlF1eeG6v3QgxJHhu4tuaDogc+G7kSA4MSBuZ8OgeSAxOS8wNy8yMDE3IGPhu6dhICBUQU5EIGh1eeG7h24gQsOsbmggR2lhbmcsICB04buJbmggSOG6o2kgRMawxqFuZyBRdXnhur90IMSR4buLbmggY8O0bmcgbmjhuq1uIHRodeG6rW4gdMOsbmggbHkgaMO0biBnacawYSBiw6AgQiB2w6Agw7RuZyBCIC0gVuG7pSDDoW4gbHkgaMO0biB24buBIG3DonUgdGh14bqrbiBnaWEgxJHDrG5oIDx0aW1lPigxMS4wOC4yMDE3KTwvdGltZT48L2E+PC9saT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIGhyZWY9Ii8ydGEzMzc0dDFjdm4vY2hpLXRpZXQtYmFuLWFuIj5RdXnhur90IMSR4buLbmg6IHPhu5EgODQgbmfDoHkgMjYvMDcvMjAxNyBj4bunYSAgVEFORCBodXnhu4duIELDrG5oIEdpYW5nLCAgdOG7iW5oIEjhuqNpIETGsMahbmcgUXV54bq/dCDEkeG7i25oIGNvbmcgbmjhuq1uIHRodeG6rW4gdMOsbmggbHkgaMO0biBnaeG7r2EgY2hpIEIgdsOgIGFuaCBUIC0gVuG7pSDDoW4gbHkgaMO0biB24buBIG3DonUgdGh14bqrbiBnaWEgxJHDrG5oIDx0aW1lPigxMS4wOC4yMDE3KTwvdGltZT48L2E+PC9saT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjxhIGhyZWY9Ii8ydGEzNDUzdDFjdm4vY2hpLXRpZXQtYmFuLWFuIj5RdXnhur90IMSR4buLbmg6IHPhu5EgNTMgbmfDoHkgMTgvMDcvMjAxNyBj4bunYSAgVEFORCBodXnhu4duIFR1eSBBbiwgIHThu4luaCBQaMO6IFnDqm4gWGluIGx5IGjDtG4gLSBW4bulIMOhbiBseSBow7RuIHbhu4EgbcOidSB0aHXhuqtuIGdpYSDEkcOsbmggPHRpbWU+KDExLjA4LjIwMTcpPC90aW1lPjwvYT48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iLzJ0YTM2OTh0MWN2bi9jaGktdGlldC1iYW4tYW4iPlF1eeG6v3QgxJHhu4tuaDogc+G7kSAwNi8yMDE3IG5nw6B5IDA1LzA3LzIwMTcgY+G7p2EgIFRBTkQgaHV54buHbiBRdeG7s25oIE5oYWksICB04buJbmggU8ahbiBMYSBYaW4gbHkgaMO0biAtIFbhu6Ugw6FuIGx5IGjDtG4gduG7gSBtw6J1IHRodeG6q24gZ2lhIMSRw6xuaCA8dGltZT4oMTQuMDguMjAxNyk8L3RpbWU+PC9hPjwvbGk+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC91bD4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9InRhYi1wYW5lIiBpZD0iNWIiPgogICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9InRpdGxlX2RldGFpX3RhYl9wdWIiPgogICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzcz0idGl0bGVfaXRlbV90YWJfcHViIj7DgW4gbOG7hyDDoXAgZOG7pW5nPC9zcGFuPgogICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBzdHlsZT0ibWFyZ2luLXRvcDogNXB4OyI+CiAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgIDwvZGl2PjwvZGl2PmQCBw9kFgYCAQ8WAh8BBVE8aDIgY2xhc3M9J3RpbWVyIGNvdW50LXRpdGxlIGNvdW50LW51bWJlcicgZGF0YS10bz0nMzI2OCcgZGF0YS1zcGVlZD0nMTUwMCc+PC9oMj5kAgMPFgIfAQVRPGgyIGNsYXNzPSd0aW1lciBjb3VudC10aXRsZSBjb3VudC1udW1iZXInIGRhdGEtdG89JzEzNDgnIGRhdGEtc3BlZWQ9JzE1MDAnPjwvaDI+ZAIFDxYCHwEFVjxoMiBjbGFzcz0ndGltZXIgY291bnQtdGl0bGUgY291bnQtbnVtYmVyJyBkYXRhLXRvPScyMjIwOTcwMDAnIGRhdGEtc3BlZWQ9JzE1MDAnPjwvaDI+ZBgBBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WAQUrY3RsMDAkQ29udGVudF9ob21lX1B1YmxpYyRjdGwwMCRidG5fUmVmcmVzaPjxb12YhScSGcDFCsuChh+rR6RRM0ZSTTlS56rF8wc8" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=gcAMdzPKLUB4A-vJaPra8La8vYiJBTXH-1t8-1pGGpggDeqKmc5SJSrpAHK8yZ3T7YSLzJUHhHkV753FfZv54u0QOstgwtjFQTTpu0JiLrA1&amp;t=637823617705833095" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=TJklMy5vysS4jDL-0mV5IiHSlvpFrT7pW_jvpuG5Xqcf_ziXkiQdkQjrDtQPMz0UvxvKKBCIZqbwV1oGRU81oSLSgjfJISRP_6jylyZUK6Q8DuR5h8kCeT89dDONTJDtVXVuLCj_aQgaHt2DQM9FEQrZBZGZ1061yjqnhr1jvjU3EA06CRKdUmT4w1BbblGa0&amp;t=ffffffffaa493ab8" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<script src="/ScriptResource.axd?d=w1ZlxZnsGDVos2AIoYncvkhY0IUgywCrY5qH6A2Fo8KWGNSpiN1Ad0HxNYAt9NnmFGOM_QFvGAAKwPCK9huiqxOUOYSyzI1OztvKnsN2qB2cjfgcgp8Yag1eU-JcMNv-XAWdbEiUSgLGlGcfex3X5xuVWD2nnuTiSI1bNrQ8uPYHm_7RunjFurUT2w70V--60&amp;t=ffffffffaa493ab8" type="text/javascript"></script>
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+</div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager', 'aspnetForm', ['tctl00$Feedback_Home$Ajax_Manager_Updata','','tctl00$Content_home_Public$ctl00$Ajax_Manager_Updata',''], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+          
+        
+<script type="text/javascript">
+    $(function () {
+        var canProcess = $('input:hidden[id*=hdnProcess]').val();
+        if (canProcess == 'TRUE') {
+            $("#popModal").modal({
+                escapeClose: false,
+                clickClose: false,
+                showClose: false
+            });
+            $("#popModal").modal('show');
+            Clear_radio_Button();
+        }
+    });
+
+</script>
+<input type="hidden" name="ctl00$Feedback_Home$hdnProcess" id="ctl00_Feedback_Home_hdnProcess" value="TRUE" />
+<!-- Popup Modal -->
+<div id="popModal" class="modal fade" role="dialog" data-backdrop="static" data-keyboard="false">
+    <div class="modal-dialog">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                
+                <h4 class="modal-title" style="font-weight: bold;">Để giúp chúng tôi phục vụ tốt hơn, mong bạn cho chúng tôi biết bạn làm nghề gì?</h4>
+            </div>
+            <div class="modal-body">
+                <div style="position: absolute; height: 30px; width: 30px; right: 200px; bottom: 5px; color: #139913; font-weight: bold;">
+                    <div id="ctl00_Feedback_Home_UpdateProgress2" style="display:none;">
+	
+                            <i class="fa fa-spinner fa-spin fa-2x fa-fw"></i><span class="sr-only">Loading...</span>
+                        
+</div>
+                </div>
+                <div id="ctl00_Feedback_Home_Ajax_Manager_Updata">
+	
+                        <table id="ctl00_Feedback_Home_Radio_STYLE" class="rd_styles" border="0">
+		<tr>
+			<td><input id="ctl00_Feedback_Home_Radio_STYLE_0" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="1" /><label for="ctl00_Feedback_Home_Radio_STYLE_0">Thẩm phán</label></td><td><input id="ctl00_Feedback_Home_Radio_STYLE_1" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="15" /><label for="ctl00_Feedback_Home_Radio_STYLE_1">Điều tra viên</label></td>
+		</tr><tr>
+			<td><input id="ctl00_Feedback_Home_Radio_STYLE_2" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="5" /><label for="ctl00_Feedback_Home_Radio_STYLE_2">Thẩm tra viên</label></td><td><input id="ctl00_Feedback_Home_Radio_STYLE_3" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="2" /><label for="ctl00_Feedback_Home_Radio_STYLE_3">Cán bộ, công chức</label></td>
+		</tr><tr>
+			<td><input id="ctl00_Feedback_Home_Radio_STYLE_4" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="3" /><label for="ctl00_Feedback_Home_Radio_STYLE_4">Thư ký Tòa án</label></td><td><input id="ctl00_Feedback_Home_Radio_STYLE_5" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="4" /><label for="ctl00_Feedback_Home_Radio_STYLE_5">Giảng viên đại học chuyên ngành luật</label></td>
+		</tr><tr>
+			<td><input id="ctl00_Feedback_Home_Radio_STYLE_6" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="9" /><label for="ctl00_Feedback_Home_Radio_STYLE_6">Trọng tài viên</label></td><td><input id="ctl00_Feedback_Home_Radio_STYLE_7" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="8" /><label for="ctl00_Feedback_Home_Radio_STYLE_7">Nhà nghiên cứu, chuyên gia pháp lý</label></td>
+		</tr><tr>
+			<td><input id="ctl00_Feedback_Home_Radio_STYLE_8" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="11" /><label for="ctl00_Feedback_Home_Radio_STYLE_8">Hòa giải viên</label></td><td><input id="ctl00_Feedback_Home_Radio_STYLE_9" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="6" /><label for="ctl00_Feedback_Home_Radio_STYLE_9">Sinh viên chuyên ngành luật</label></td>
+		</tr><tr>
+			<td><input id="ctl00_Feedback_Home_Radio_STYLE_10" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="12" /><label for="ctl00_Feedback_Home_Radio_STYLE_10">Luật gia</label></td><td><input id="ctl00_Feedback_Home_Radio_STYLE_11" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="10" /><label for="ctl00_Feedback_Home_Radio_STYLE_11">Người dân</label></td>
+		</tr><tr>
+			<td><input id="ctl00_Feedback_Home_Radio_STYLE_12" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="7" /><label for="ctl00_Feedback_Home_Radio_STYLE_12">Luật sư</label></td><td><input id="ctl00_Feedback_Home_Radio_STYLE_13" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="13" /><label for="ctl00_Feedback_Home_Radio_STYLE_13">Khác ...</label></td>
+		</tr><tr>
+			<td><input id="ctl00_Feedback_Home_Radio_STYLE_14" type="radio" name="ctl00$Feedback_Home$Radio_STYLE" value="14" /><label for="ctl00_Feedback_Home_Radio_STYLE_14">Kiểm sát viên</label></td><td></td>
+		</tr>
+	</table>
+                        <div class="modal-footer">
+                            <span id="ctl00_Feedback_Home_lb_Messages_poup" style="color:#CC3300;"></span>
+                            <input type="submit" name="ctl00$Feedback_Home$cmdSave_Regis" value="Xác nhận" onclick="javascript:return Radio_check();" id="ctl00_Feedback_Home_cmdSave_Regis" class="btn btn-danger" />
+                        </div>
+                    
+</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<script>
+    function Clear_radio_Button() {
+        var rbl = document.getElementById("ctl00_Feedback_Home_Radio_STYLE");
+        var radio = rbl.getElementsByTagName("input");
+        for (var i = 0; i < radio.length; i++) {
+            radio[i].checked = false;
+        }
+        $('#ctl00_Feedback_Home_lb_Messages_poup').html("");
+    }
+    function Radio_check() {
+        var cx = 0;
+        var rbl = document.getElementById("ctl00_Feedback_Home_Radio_STYLE");
+        var radio = rbl.getElementsByTagName("input");
+        for (var i = 0; i < radio.length; i++) {
+            if (radio[i].checked) {
+                cx++;
+            }
+        }
+        if (cx == '0') {
+            $('#ctl00_Feedback_Home_lb_Messages_poup').html("Bạn phải chọn một lĩnh vực.");
+            return false;
+        }
+        return true;
+    }
+    function hide_pupup() {
+        $('#popModal').hide();
+        $('.modal-backdrop').hide();
+        $(document.body).removeClass("modal-open");
+        $(document.body).removeAttr("style");
+    }
+</script>
+<style>
+    .modal-footer span {
+        padding-right: 20px;
+    }
+
+    .modal-body label {
+        font-weight: normal;
+        font-size: 0.8em;
+    }
+
+    .rd_styles tr td {
+        width: 10%;
+    }
+
+    .modal-dialog {
+        margin: 30px auto;
+    }
+
+    .modal-title {
+        font-size: 14px;
+        line-height: 1.2em;
+    }
+
+    .modal-dialog {
+    }
+
+    @media screen and (min-width: 768px) {
+        .modal-body label {
+            font-weight: normal;
+            font-size: 1em;
+        }
+
+        .rd_styles tr td {
+            width: 10%;
+        }
+
+        .modal-dialog {
+            margin: 200px auto;
+        }
+
+        .modal-title {
+            font-size: 18px;
+            line-height: 1.3em;
+        }
+
+        .modal-dialog {
+            width: 700px;
+        }
+    }
+</style>
+
+          
+        
+    
+<style>
+    body {
+        line-height: 1.2em;
+    }
+  body  .Detail_Feedback_pub
+    {
+        font-size:17px;
+    }
+        body .panel-heading {
+            line-height: 1em;
+        }
+
+    .Radio_buttom_pub {
+        line-height: 0.8em;
+    }
+
+        .Radio_buttom_pub h4 {
+            margin-bottom: 5px;
+            font-size: 17px;
+            color: #2e3233;
+            font-family: 'Times New Roman';
+            margin-top: 3px;
+        }
+
+        .Radio_buttom_pub label {
+            font-weight: 400;
+            font-size: 17px;
+            color: #2e3233;
+            font-family: 'Times New Roman';
+        }
+</style>
+<main class="cd-main-content">
+    <section class="component-html">
+        <div id="ghphero_comp">
+            <section class="ghpBanner_details" style="padding-bottom: 10px; background-color: #a10505;">
+                <div class="container-fluid">
+                    <div class="col-sm-12 col-md-12 col-lg-12">
+                        <div class="ghptextSpace">
+                            <img src="/Resources/Images/Logo/Logo_public_comp.png" class="img-responsive" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+</main>
+<section class="Content_detail_public contai_top_pub">
+    <div class="container">
+        <div class="pading_search_pub">
+            <div class="row">
+                
+                <div class="col-xs-12 col-sm-5 col-md-4 col-lg-4">
+                    <div class="search_left_pub details_pub">
+                        
+                      <div class="panel panel-blue">
+                         <div class="panel-heading">
+                              <strong>
+                                  <label>Bản án số: </label>
+                                  <span>35<br/> ngày 24/01/2025</span>
+                              </strong>
+                                 <ul class="list_count_pub">
+                                    <li><i class="fa fa-eye"></i> 1 </li><li><i class="fa fa-download"></i> 1 </li>
+                                 </ul>
+
+                          </div>
+                          <ul class="list-group" style="padding-bottom: 10px;">
+                              <li class="list-group-item">
+                                  <label>Tên bản án: </label>
+                                  <span>Lê Thị Yến N-Mai Chí N1 <time>(04.08.2025)</span>
+                              </li><li class="list-group-item">
+                                  <p>
+                                      <label>Quan hệ pháp luật:</label><span style="line-height:21px">Vụ án ly hôn về mâu thuẫn gia đình</span>
+                                  </p>
+                              </li><li class="list-group-item">
+                                  <label>Cấp xét xử: </label><span>Sơ thẩm</span>
+                              </li>
+                              <li class="list-group-item">
+                                  <label>Loại vụ/việc:</label><span>Hôn nhân và gia đình</span>
+                              </li>
+                              <li class="list-group-item">
+                                  <label>Tòa án xét xử:</label><span> Tòa án nhân dân khu vực 3 - Cà Mau,  tỉnh Cà Mau</span>
+                              </li>
+                              <li class="list-group-item">
+                                  <label>Áp dụng án lệ:</label><span> Không</span>
+                              </li>
+                              <li class="list-group-item">
+                                   <label>Đính chính:</label>
+                                   <span>0</span>
+                              </li>
+                              <li class="list-group-item">
+                                  <p class="Description_pub">
+                                      <label>Thông tin về vụ/việc: </label>
+                                      <span>Chấp nhận yêu cầu khởi kiện của nguyên đơn.</span> 
+                                  </p>
+                              </li>
+                               <li class="list-group-item">
+                                   <span><strong>Tổng số lượt được bình chọn làm nguồn phát triển án lệ: 0</strong></span>
+                              </li>
+                       </ul>
+                  </div>
+                    </div>
+                    <div class="Detail_Feedback_pub" style="position: relative;">
+                        <div id="ctl00_Content_home_Public_ctl00_Ajax_Manager_Updata">
+	
+                                <div class="panel panel-blue">
+                                    <div style="position: absolute; height: 60px; width: 80px; right: 0px; top: 0px; color: #139913; font-weight: bold; z-index: 10000;">
+                                        <div id="ctl00_Content_home_Public_ctl00_UpdateProgress2" style="display:none;">
+		
+                                                <i class="fa fa-spinner fa-spin fa-5x fa-fw"></i><span class="sr-only">Loading...</span>
+                                            
+	</div>
+                                    </div>
+                                    <div class="panel-heading">
+                                        <strong>
+                                            <label style="line-height:20px">Ý kiến phản hồi đối với Bản án số: 35 ngày 24/01/2025</label>
+                                        </strong>
+                                    </div>
+                                    
+                                    <ul class="list-group" style="padding-bottom: 10px; padding-top: 0px;">
+                                        
+                                        <li class="list-group-item">
+                                            <div class="Radio_buttom_pub">
+                                                <h4><b>1. Hình thức bố cục</b></h4>
+                                                <span id="ctl00_Content_home_Public_ctl00_RADIO_STYLE"><input id="ctl00_Content_home_Public_ctl00_RADIO_STYLE_0" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_STYLE" value="2" /><label for="ctl00_Content_home_Public_ctl00_RADIO_STYLE_0">Đúng quy định</label><br /><input id="ctl00_Content_home_Public_ctl00_RADIO_STYLE_1" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_STYLE" value="3" /><label for="ctl00_Content_home_Public_ctl00_RADIO_STYLE_1">Không đúng quy định</label></span>
+                                                <h4><b>2. Văn phong, ngôn ngữ pháp lý</b></h4>
+                                                <span id="ctl00_Content_home_Public_ctl00_RADIO_LANGUAGE"><input id="ctl00_Content_home_Public_ctl00_RADIO_LANGUAGE_0" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_LANGUAGE" value="5" /><label for="ctl00_Content_home_Public_ctl00_RADIO_LANGUAGE_0">Tốt</label><br /><input id="ctl00_Content_home_Public_ctl00_RADIO_LANGUAGE_1" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_LANGUAGE" value="6" /><label for="ctl00_Content_home_Public_ctl00_RADIO_LANGUAGE_1">Trung bình</label><br /><input id="ctl00_Content_home_Public_ctl00_RADIO_LANGUAGE_2" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_LANGUAGE" value="7" /><label for="ctl00_Content_home_Public_ctl00_RADIO_LANGUAGE_2">Kém</label></span>
+                                                <h4><b>3. Lập luận, nhận định</b></h4>
+                                                <span id="ctl00_Content_home_Public_ctl00_RADIO_IDENTIFIED"><input id="ctl00_Content_home_Public_ctl00_RADIO_IDENTIFIED_0" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_IDENTIFIED" value="9" /><label for="ctl00_Content_home_Public_ctl00_RADIO_IDENTIFIED_0">Tốt</label><br /><input id="ctl00_Content_home_Public_ctl00_RADIO_IDENTIFIED_1" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_IDENTIFIED" value="10" /><label for="ctl00_Content_home_Public_ctl00_RADIO_IDENTIFIED_1">Trung bình</label><br /><input id="ctl00_Content_home_Public_ctl00_RADIO_IDENTIFIED_2" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_IDENTIFIED" value="11" /><label for="ctl00_Content_home_Public_ctl00_RADIO_IDENTIFIED_2">Kém</label></span>
+                                                <h4><b>4. Có thể làm nguồn án lệ</b></h4>
+                                                <span id="ctl00_Content_home_Public_ctl00_RADIO_LAW_SOURCE"><input id="ctl00_Content_home_Public_ctl00_RADIO_LAW_SOURCE_0" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_LAW_SOURCE" value="13" /><label for="ctl00_Content_home_Public_ctl00_RADIO_LAW_SOURCE_0">Chọn</label></span>
+                                                <h4><b>5. Ý kiến khác</b></h4>
+                                                <span id="ctl00_Content_home_Public_ctl00_RADIO_ANOTHER_IDEA"><input id="ctl00_Content_home_Public_ctl00_RADIO_ANOTHER_IDEA_0" type="radio" name="ctl00$Content_home_Public$ctl00$RADIO_ANOTHER_IDEA" value="15" onclick="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$Content_home_Public$ctl00$RADIO_ANOTHER_IDEA$0\&#39;,\&#39;\&#39;)&#39;, 0)" /><label for="ctl00_Content_home_Public_ctl00_RADIO_ANOTHER_IDEA_0">Chọn</label></span>
+                                            </div>
+                                        </li>
+                                        <li class="list-group-item" style="text-align: left;display:none;">
+                                            <input type="submit" name="ctl00$Content_home_Public$ctl00$bnt_clear_pub" value="Hủy chọn" id="ctl00_Content_home_Public_ctl00_bnt_clear_pub" class="btn btn-default btn-xs" />
+                                        </li>
+                                        <li id="ctl00_Content_home_Public_ctl00_LI_FEEDBACK_CONTENT" class="list-group-item" style="display:none;">
+                                            <textarea name="ctl00$Content_home_Public$ctl00$txt_FEEDBACK_CONTENT" rows="4" cols="20" id="ctl00_Content_home_Public_ctl00_txt_FEEDBACK_CONTENT" class="form-control" placeholder="Nhập nội dung phản hồi" style="color:#006666;">
+</textarea>
+                                            <h6 id="count_message" class="count_mess_pub"></h6>
+                                        </li>
+                                        <li class="list-group-item">
+                                            <div class="row">
+                                                <div class="col-xs-12 col-md-12">
+                                                    <label style="margin-top: 10px;">Mã xác thực:</label>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-xs-4 col-md-4">
+                                                    <input name="ctl00$Content_home_Public$ctl00$txtCaptcha" type="text" id="ctl00_Content_home_Public_ctl00_txtCaptcha" tabindex="28" class="form-control" onkeydown="return (event.keyCode!=13);" />
+                                                </div>
+                                                <div class="col-xs-8  col-md-8">
+                                                    <img id="ctl00_Content_home_Public_ctl00_imgCaptcha" src="/Resources/Securities/GenerateCaptcha.aspx?638899503284777633" style="border-width:0px;" />
+                                                    <input type="image" name="ctl00$Content_home_Public$ctl00$btn_Refresh" id="ctl00_Content_home_Public_ctl00_btn_Refresh" class="btn btn-sm" src="../Resources/Images/replace2.ico" style="height:45px;width:55px;border-width:0px;" />
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-xs-12 col-md-12">
+                                                    <span id="ctl00_Content_home_Public_ctl00_lb_Messages_poup" style="color:#009933;"></span>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-xs-12 col-md-12 FeedBack_align_pub">
+                                                    <input type="submit" name="ctl00$Content_home_Public$ctl00$cmd_Feedback_pub" value="Gửi phản hồi" onclick="javascript:return check_colum();" id="ctl00_Content_home_Public_ctl00_cmd_Feedback_pub" class="btn btn-primary btn-sm primaryblue" />
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    
+                                </div>
+                                <input type="hidden" name="ctl00$Content_home_Public$ctl00$Hi_FEEDBACK" id="ctl00_Content_home_Public_ctl00_Hi_FEEDBACK" value="0" />
+                            
+</div>
+                    </div>
+
+                </div>
+                
+                
+                <div class="col-xs-12 col-sm-7 col-md-8 col-lg-8">
+                    <h3 class="title_new_public title_pad_top_pub">Thông tin chi tiết</h3>
+                    
+                    <div class="row" style="margin-top: 15px; margin-bottom: 30px;">
+                        <div class="col-xs-12 col-md-12" style="margin-top: 0px;">
+                            <div id="exTab3">
+                                
+                 <ul class="nav nav-pills nav-justified">
+                   <li class="nav-item active"><a href="#1b" data-toggle="tab" style="border-left: 1px solid #b8c3ce;">Bản án</a></li>
+                   <li class="nav-item"><a class="nav-link" href="#2b" data-toggle="tab">Tải bản án</a></li>
+                   <li class="nav-item"><a class="nav-link" href="#3b" data-toggle="tab">Tải bản đính chính</a></li>
+                   <li class="nav-item"><a class="nav-link" href="#4b" data-toggle="tab">Bản án, quyết định tương tự về cùng quan hệ pháp luật</a></li>
+                   <li class="nav-item"><a class="nav-link" href="#5b" data-toggle="tab">Án lệ áp dụng</a></li>
+                 </ul>
+                <div class="tab-content clearfix">
+                    <div class="tab-pane active" id="1b" style="">
+                            <div class="title_detai_tab_pub">
+                                <span class="title_item_tab_pub">Ngày tuyên án: 24/01/2025</span>
+                            </div>
+                           <div style="margin-top: 5px;"><iframe id="iframe_pub" src="/Resources/pdfjs/web/viewer.html?file=%2F3ta1863517t1cvn/" runat="server"></iframe>
+                          </div>
+                       </div><div class="tab-pane" id="2b">
+                         <div class="title_detai_tab_pub">
+                            <span class="title_item_tab_pub">Tải bản án</span>
+                        </div><div class="btn_set_color"><i class="fa fa-download" aria-hidden="true"></i>
+                                  <a href="/5ta1863517t1cvn/NhiNguyen.pdf" download>35.pdf</a>
+                                </div>
+                      </div><div class="tab-pane" id="3b">
+                        <div class="title_detai_tab_pub">
+                            <span class="title_item_tab_pub">Tải bản đính chính</span>
+                        </div></div>
+                       <div class="tab-pane" id="4b">
+                              <div class="title_detai_tab_pub">
+                                 <span class="title_item_tab_pub">Bản án, quyết định tương tự về cùng quan hệ pháp luật</span>
+                             </div>
+                            <div style="margin-top: 5px;">
+                              <div class="text_inner_similar">
+                                  <ul>
+                                 <li><a href="/2ta1171t1cvn/chi-tiet-ban-an">Bản án: số 02/2016/HNGĐ-ST ngày 12/04/2016 của  TAND TX. Ayun Pa,  tỉnh Gia Lai ly hôn, tranh chấp chia tài sản khi ly hôn - Vụ án ly hôn về mâu thuẫn gia đình <time>(18.07.2017)</time></a></li>
+                                 <li><a href="/2ta3390t1cvn/chi-tiet-ban-an">Bản án: số 262 ngày 29/06/2017 của  TAND huyện Châu Phú,  tỉnh An Giang Tranh chấp hôn nhân và gia đình - Vụ án ly hôn về mâu thuẫn gia đình <time>(11.08.2017)</time></a></li>
+                                 <li><a href="/2ta857t1cvn/chi-tiet-ban-an">Quyết định: số 168 ngày 15/06/2017 của  TAND TP. Gò Công,  tỉnh Tiền Giang Nguyễn Thị Ngọc L - Trần Văn L - Vụ án ly hôn về mâu thuẫn gia đình <time>(17.07.2017)</time></a></li>
+                                 <li><a href="/2ta3511t1cvn/chi-tiet-ban-an">Quyết định: số 462 ngày 20/07/2017 của  TAND Quận 7,  TP. Hồ Chí Minh Bà X - Ông T - Vụ án ly hôn về mâu thuẫn gia đình <time>(11.08.2017)</time></a></li>
+                                 <li><a href="/2ta3301t1cvn/chi-tiet-ban-an">Quyết định: số 40 ngày 25/07/2017 của  TAND huyện Hoành Bồ,  tỉnh Quảng Ninh Quyết định công nhận thuận tình ly hôn và sự thoả thuận của các đương sự - Vụ án ly hôn về mâu thuẫn gia đình <time>(11.08.2017)</time></a></li>
+                                 <li><a href="/2ta2303t1cvn/chi-tiet-ban-an">Quyết định: số 23/2017/ QĐST - HNGĐ ngày 14/07/2017 của  TAND huyện Văn Chấn,  tỉnh Yên Bái Hôn nhân gia đình - Vụ án ly hôn về mâu thuẫn gia đình <time>(04.08.2017)</time></a></li>
+                                 <li><a href="/2ta1980t1cvn/chi-tiet-ban-an">Quyết định: số 34 ngày 07/07/2017 của  TAND huyện Bắc Hà,  tỉnh Lào Cai Ly hôn, tranh chấp về nuôi con khi ly hôn - Vụ án ly hôn về mâu thuẫn gia đình <time>(02.08.2017)</time></a></li>
+                                 <li><a href="/2ta3235t1cvn/chi-tiet-ban-an">Quyết định: số 115 ngày 11/07/2017 của  TAND huyện Đồng Phú,  tỉnh Bình Phước  Giải quyết ly hôn - Vụ án ly hôn về mâu thuẫn gia đình <time>(11.08.2017)</time></a></li>
+                                 <li><a href="/2ta2020t1cvn/chi-tiet-ban-an">Quyết định: số 110/2017/QĐST-HNGĐ ngày 03/07/2017 của  TAND TX. Phú Mỹ,  tỉnh Bà Rịa_Vũng Tàu Quyết định công nhận thuận tình ly hôn và sự thỏa thuận của các đương sự - Vụ án ly hôn về mâu thuẫn gia đình <time>(03.08.2017)</time></a></li>
+                                 <li><a href="/2ta3326t1cvn/chi-tiet-ban-an">Quyết định: số 102/2017/QĐST-HNGĐ ngày 04/08/2017 của  TAND huyện Nam Sách,  tỉnh Hải Dương Nguyễn Thị D - Tạ Văn (Quang) C - Vụ án ly hôn về mâu thuẫn gia đình <time>(11.08.2017)</time></a></li>
+                                 <li><a href="/2ta1365t1cvn/chi-tiet-ban-an">Quyết định: số 24 ngày 13/07/2017 của  TAND huyện Đạ Huoai,  tỉnh Lâm Đồng ly hôn - Vụ án ly hôn về mâu thuẫn gia đình <time>(20.07.2017)</time></a></li>
+                                 <li><a href="/2ta3085t1cvn/chi-tiet-ban-an">Quyết định: số 71/2017 ngày 14/07/2017 của  TAND huyện Lương Sơn,  tỉnh Hòa Bình Ly hôn - Vụ án ly hôn về mâu thuẫn gia đình <time>(10.08.2017)</time></a></li>
+                                 <li><a href="/2ta3055t1cvn/chi-tiet-ban-an">Quyết định: số 49 ngày 18/07/2017 của  TAND TX. Ba Đồn,  tỉnh Quảng Bình Quyết định công nhận thuận tình ly hôn và sự thỏa thuận của các đương sự - Vụ án ly hôn về mâu thuẫn gia đình <time>(10.08.2017)</time></a></li>
+                                 <li><a href="/2ta3046t1cvn/chi-tiet-ban-an">Quyết định: số 78/2017/HNGĐ ngày 13/07/2017 của  TAND TP. Phủ Lý,  tỉnh Hà Nam Nguyen Kim A Pham Tuan A - Vụ án ly hôn về mâu thuẫn gia đình <time>(10.08.2017)</time></a></li>
+                                 <li><a href="/2ta4218t1cvn/chi-tiet-ban-an">Quyết định: số 229 ngày 24/07/2017 của  TAND huyện Châu Thành,  tỉnh Tây Ninh Xin ly hôn - Vụ án ly hôn về mâu thuẫn gia đình <time>(16.08.2017)</time></a></li>
+                                 <li><a href="/2ta1904t1cvn/chi-tiet-ban-an">Quyết định: số 51 ngày 12/07/2017 của  TAND huyện Hớn Quản,  tỉnh Bình Phước Ly hôn - Vụ án ly hôn về mâu thuẫn gia đình <time>(02.08.2017)</time></a></li>
+                                 <li><a href="/2ta3350t1cvn/chi-tiet-ban-an">Quyết định: số 81 ngày 19/07/2017 của  TAND huyện Bình Giang,  tỉnh Hải Dương Quyết định công nhận thuận tình ly hôn giưa bà B và ông B - Vụ án ly hôn về mâu thuẫn gia đình <time>(11.08.2017)</time></a></li>
+                                 <li><a href="/2ta3374t1cvn/chi-tiet-ban-an">Quyết định: số 84 ngày 26/07/2017 của  TAND huyện Bình Giang,  tỉnh Hải Dương Quyết định cong nhận thuận tình ly hôn giữa chi B và anh T - Vụ án ly hôn về mâu thuẫn gia đình <time>(11.08.2017)</time></a></li>
+                                 <li><a href="/2ta3453t1cvn/chi-tiet-ban-an">Quyết định: số 53 ngày 18/07/2017 của  TAND huyện Tuy An,  tỉnh Phú Yên Xin ly hôn - Vụ án ly hôn về mâu thuẫn gia đình <time>(11.08.2017)</time></a></li>
+                                 <li><a href="/2ta3698t1cvn/chi-tiet-ban-an">Quyết định: số 06/2017 ngày 05/07/2017 của  TAND huyện Quỳnh Nhai,  tỉnh Sơn La Xin ly hôn - Vụ án ly hôn về mâu thuẫn gia đình <time>(14.08.2017)</time></a></li>
+                                   </ul>
+                                </div>
+                             </div>
+                      </div>
+                    <div class="tab-pane" id="5b">
+                          <div class="title_detai_tab_pub">
+                           <span class="title_item_tab_pub">Án lệ áp dụng</span>
+                         </div>
+                          <div style="margin-top: 5px;">
+                       </div>
+                     </div></div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</section>
+<style>
+    .count_mess_pub {
+        text-align: right;
+        font-size: 14px;
+        color: #808080;
+        font-weight: bold;
+    }
+</style>
+<script>
+    function check_colum() {
+        if ($('#ctl00_Content_home_Public_ctl00_RADIO_STYLE input[type=radio]:checked').val() == undefined &&
+            $('#ctl00_Content_home_Public_ctl00_RADIO_LANGUAGE input[type=radio]:checked').val() == undefined &&
+            $('#ctl00_Content_home_Public_ctl00_RADIO_IDENTIFIED input[type=radio]:checked').val() == undefined &&
+            $('#ctl00_Content_home_Public_ctl00_RADIO_LAW_SOURCE input[type=radio]:checked').val() == undefined &&
+            $('#ctl00_Content_home_Public_ctl00_RADIO_ANOTHER_IDEA input[type=radio]:checked').val() == undefined) {
+            window.confirm('Bạn chưa lựa chọn ý kiến góp ý.');
+            return false;
+        }
+        if (document.getElementById('ctl00_Content_home_Public_ctl00_Hi_FEEDBACK').value == '1') {
+            if (document.getElementById('ctl00_Content_home_Public_ctl00_txt_FEEDBACK_CONTENT').value == '') {
+                window.confirm('Bạn chưa nhập nội dung phản hồi.');
+                return false;
+            }
+        }
+        if (document.getElementById('ctl00_Content_home_Public_ctl00_txtCaptcha').value == '') {
+            window.confirm('Bạn chưa nhập: Mã xác thực.');
+            return false;
+        }
+        return true;
+    }
+</script>
+
+
+    
+<script type='text/javascript'> var text_max = 500;$('#count_message').html(text_max + ' ký tự còn lại'); $('#ctl00_Content_home_Public_ctl00_txt_FEEDBACK_CONTENT').keyup(function() { var text_length = $('#ctl00_Content_home_Public_ctl00_txt_FEEDBACK_CONTENT').val().length;var text_remaining = text_max - text_length;  $('#count_message').html(text_remaining + ' ký tự còn lại');});</script>
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.add_init(function() {
+    $create(Sys.UI._UpdateProgress, {"associatedUpdatePanelId":null,"displayAfter":10,"dynamicLayout":true}, null, null, $get("ctl00_Feedback_Home_UpdateProgress2"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.UI._UpdateProgress, {"associatedUpdatePanelId":"ctl00_Content_home_Public_ctl00_Ajax_Manager_Updata","displayAfter":10,"dynamicLayout":true}, null, null, $get("ctl00_Content_home_Public_ctl00_UpdateProgress2"));
+});
+//]]>
+</script>
+</form>
+    
+    
+<div class="container" style="margin-top: 0px; padding-top: 0px;">
+    <div class="row">
+        <div>
+            <div class="col-xs-4 col-md-4">
+                <div class="counter col_fourth">
+                    <i class="fa fa-user-o fa-2x" aria-hidden="false"></i>
+                    <h2 class='timer count-title count-number' data-to='3268' data-speed='1500'></h2>
+                    <p class="count-text ">Số lượt đang truy cập</p>
+                </div>
+            </div>
+            <div class="col-xs-4 col-md-4">
+                <div class="counter col_fourth">
+                    <i class="fa fa-bar-chart fa-2x"></i>
+                    <h2 class='timer count-title count-number' data-to='1348' data-speed='1500'></h2>
+                    <p class="count-text ">Số lượt truy cập trong ngày</p>
+                </div>
+            </div>
+            <div class="col-xs-4 col-md-4">
+                <div class="counter col_fourth end">
+                    <i class="fa fa-line-chart fa-2x"></i>
+                    <h2 class='timer count-title count-number' data-to='222097000' data-speed='1500'></h2>
+                    <p class="count-text ">Tổng số lượt truy cập</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12">
+            <script>
+                (function (i, s, o, g, r, a, m) {
+                    i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                        (i[r].q = i[r].q || []).push(arguments)
+                    }, i[r].l = 1 * new Date(); a = s.createElement(o),
+                        m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+                })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+                ga('create', 'UA-101179901-1', 'auto');
+                ga('send', 'pageview');
+            </script>
+        </div>
+    </div>
+</div>
+<style>
+    .counter {
+        /*background-color: #ffffff;*/
+        padding: 20px 0;
+        border-radius: 5px;
+    }
+
+    .count-title {
+        font-size: 25px;
+        font-weight: normal;
+        margin-top: 6px;
+        margin-bottom: 0;
+        text-align: center;
+    }
+
+    .count-text {
+        font-size: 13px;
+        font-weight: normal;
+        margin-top: 10px;
+        margin-bottom: 0;
+        text-align: center;
+    }
+
+    .fa-2x {
+        margin: 0 auto;
+        float: none;
+        display: table;
+        color: #a10505;
+    }
+
+    @media screen and (min-width: 768px) {
+        .count-title {
+            font-size: 40px;
+            font-weight: normal;
+            margin-top: 10px;
+            margin-bottom: 0;
+            text-align: center;
+        }
+
+        .count-text {
+            font-size: 22px;
+            font-weight: normal;
+            margin-top: 10px;
+            margin-bottom: 0;
+            text-align: center;
+        }
+    }
+</style>
+<script>
+                (function ($) {
+                    $.fn.countTo = function (options) {
+                        options = options || {};
+
+                        return $(this).each(function () {
+                            // set options for current element
+                            var settings = $.extend({}, $.fn.countTo.defaults, {
+                                from: $(this).data('from'),
+                                to: $(this).data('to'),
+                                speed: $(this).data('speed'),
+                                refreshInterval: $(this).data('refresh-interval'),
+                                decimals: $(this).data('decimals')
+                            }, options);
+
+                            // how many times to update the value, and how much to increment the value on each update
+                            var loops = Math.ceil(settings.speed / settings.refreshInterval),
+                                increment = (settings.to - settings.from) / loops;
+
+                            // references & variables that will change with each update
+                            var self = this,
+                                $self = $(this),
+                                loopCount = 0,
+                                value = settings.from,
+                                data = $self.data('countTo') || {};
+
+                            $self.data('countTo', data);
+
+                            // if an existing interval can be found, clear it first
+                            if (data.interval) {
+                                clearInterval(data.interval);
+                            }
+                            data.interval = setInterval(updateTimer, settings.refreshInterval);
+
+                            // initialize the element with the starting value
+                            render(value);
+
+                            function updateTimer() {
+                                value += increment;
+                                loopCount++;
+
+                                render(value);
+
+                                if (typeof (settings.onUpdate) == 'function') {
+                                    settings.onUpdate.call(self, value);
+                                }
+
+                                if (loopCount >= loops) {
+                                    // remove the interval
+                                    $self.removeData('countTo');
+                                    clearInterval(data.interval);
+                                    value = settings.to;
+
+                                    if (typeof (settings.onComplete) == 'function') {
+                                        settings.onComplete.call(self, value);
+                                    }
+                                }
+                            }
+
+                            function render(value) {
+                                var formattedValue = settings.formatter.call(self, value, settings);
+                                $self.html(formattedValue);
+                            }
+                        });
+                    };
+
+                    $.fn.countTo.defaults = {
+                        from: 0,               // the number the element should start at
+                        to: 0,                 // the number the element should end at
+                        speed: 1000,           // how long it should take to count between the target numbers
+                        refreshInterval: 100,  // how often the element should be updated
+                        decimals: 0,           // the number of decimal places to show
+                        formatter: formatter,  // handler for formatting the value before rendering
+                        onUpdate: null,        // callback method for every time the element is updated
+                        onComplete: null       // callback method for when the element finishes updating
+                    };
+
+                    function formatter(value, settings) {
+                        return value.toFixed(settings.decimals);
+                    }
+                }(jQuery));
+
+                jQuery(function ($) {
+                    // custom formatting example
+                    $('.count-number').data('countToOptions', {
+                        formatter: function (value, options) {
+                            return value.toFixed(options.decimals).replace(/\B(?=(?:\d{3})+(?!\d))/g, '.');
+                        }
+                    });
+
+                    // start all the timers
+                    $('.timer').each(count);
+
+                    function count(options) {
+                        var $this = $(this);
+                        options = $.extend({}, options || {}, $this.data('countToOptions') || {});
+                        $this.countTo(options);
+                    }
+                });
+</script>
+
+    
+    <footer class="additional">
+        <div class="container-fluid">
+            <div class="row" style="padding-top: 20px;">
+                <div class="col-xs-12 col-md-7">
+                    <h3 style="padding-top: 20px;"><b>TÒA ÁN NHÂN DÂN TỐI CAO</b> </h3>
+                    <p>Địa chỉ: Số 48 Lý Thường Kiệt, Q. Hoàn Kiếm, Tp. Hà Nội</p>
+                    <p>Điện thoại: 024.62741155 - Email: congbobanan@toaan.gov.vn</p>
+                    
+                    <p class="copyright_pub">
+                        © Bản quyền thuộc Tòa án nhân dân tối cao. Việc đăng tải, phát hành lại các thông tin, dữ liệu từ 
+                        <br />
+                        Trang thông tin điện tử này (congbobanan.toaan.gov.vn) dưới bất kỳ hình thức nào 
+                        <br />
+                        phải được sự đồng ý bằng văn bản của Tòa án nhân dân tối cao.
+                    </p>
+                </div>
+                <div class="col-xs-12 col-md-5">
+                    <div class="row">
+                        <div class="col-xs-6 col-md-6">
+                            <a target="_blank" href="http://www.toaan.gov.vn">
+                                <div class="thumbnail">
+                                    <img src="/Resources/Images/home_service/portal_toaan.png" />
+                                    <div class="caption">
+                                        <p>
+                                            CỔNG THÔNG TIN ĐIỆN TỬ
+                                            TÒA ÁN NHÂN DÂN TỐI CAO
+                                        </p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xs-6 col-md-6">
+                            <a target="_blank" href="http://anle.toaan.gov.vn">
+                                <div class="thumbnail">
+                                    <img src="/Resources/Images/home_service/portal_anle.png" />
+                                    <div class="caption">
+                                        <p>
+                                            TRANG ĐIỆN TỬ ÁN LỆ
+                                        </p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="/Resources/mega-site-navigation/js/jquery.mobile.custom.min.js"></script>
+    <script src="/Resources/mega-site-navigation/js/main.js"></script>
+    <style>
+        .thumbnail {
+            background-color: transparent;
+            border: 0px;
+            margin-bottom: 0px;
+            padding: 0px;
+            padding-top: 15px;
+        }
+
+            .thumbnail .caption {
+                text-align: center;
+            }
+
+                .thumbnail .caption p {
+                    color: #f7eeee;
+                    font-family: Arial;
+                    font-weight: bold;
+                    font-size: 15px;
+                }
+
+        footer.additional h3 {
+            color: #ffffff;
+            margin: 0 0 10px 10px;
+        }
+
+        body .copyright_pub {
+            line-height: 1.4em;
+        }
+    </style>
+</body>
+</html>
+

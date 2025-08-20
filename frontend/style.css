@@ -1,0 +1,71 @@
+/* Audio chat */
+[class*=st-key-audio-chat] {
+    position: absolute !important;
+    bottom: 110px;
+    left: 80px;
+    right: 80px;
+    width: auto !important;
+    z-index: 100;
+}
+
+.st-key-stop-speech {
+    position: absolute !important;
+    bottom: 126px;
+    left: 20px;
+    width: auto !important;
+    z-index: 100;
+}
+
+/* Input chat */
+.st-key-input-chat {
+    margin-top: 80px;
+}
+
+/* Chat sessions */
+.st-key-chat-sessions {
+    height: 500px;
+    overflow-y: auto;
+    margin: -8px;
+}
+
+.st-key-chat-sessions button {
+    padding: 2px !important;
+}
+
+.st-key-chat-sessions [direction="row"] {
+    gap: 4px
+}
+
+[class*=st-key-chat-section-select] button {
+    padding: 0 8px !important;
+}
+
+[class*="st-key-chat-session-"] {
+    padding: 8px;
+}
+
+[class*="st-key-chat-session-"] p {
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: left;
+}
+
+[class*="st-key-chat-session-"] button [data-testid="stMarkdownContainer"] {
+    width: 100%;
+}
+
+.st-key-chat-session-active {
+    border: 1px solid #fff;
+    border-radius: 8px;
+    background: cadetblue;
+}
+
+/* Suggestion */
+.st-key-suggestion-container {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }

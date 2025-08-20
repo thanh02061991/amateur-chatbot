@@ -1,0 +1,68 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.tox/
+.nox/
+nosetests.xml
+coverage.xml
+
+# PyInstaller
+#  Usually these files are written by a python script at the root level of the project.
+#  Therefore they are not added to a specific folder in this gitignore.
+#  For example:
+#  `pyinstaller --onefile my_project.py`
+#  The resulting files are 'dist/my_project' and 'my_project.spec'
+*.spec
+_pyi_build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Các file cấu hình nhạy cảm
+# Thêm file chứa các biến môi trường hoặc khóa API
+.env.local
+.env.production
+.env
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.bak
+*~
+
+# Unnescessary DB
+chat_database.db
+
+# Trash data
+*chat_sessions/
